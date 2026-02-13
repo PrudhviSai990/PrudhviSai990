@@ -38,7 +38,7 @@ Git • GitHub • OOP • DBMS • Data Structures • API Integration
 
 ## 📌 Featured Projects
 
-### 🧠 AI-Powered Interview Question Generator
+### 🧠 AI-Powered Interview Question Generator (Currently Working ON)
 Flask-based application that parses resumes and generates structured interview questions using AI APIs.  
 - Resume parsing with PDF extraction  
 - Skill-based question generation  
@@ -60,14 +60,6 @@ Data cleaning and trend analysis project using Python & Pandas.
 - Data preprocessing  
 - Exploratory analysis  
 - Pattern identification from real datasets  
-
----
-
-## 📈 Currently Working On
-
-- Enhancing AI-based automation systems  
-- Improving backend architecture design  
-- Strengthening API and database integration skills  
 
 ---
 
